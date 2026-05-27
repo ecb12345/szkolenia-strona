@@ -1,28 +1,27 @@
-export default function HomePage() {
+export default function MarketingPage() {
   return (
-    <div className="bg-surface">
-      {/* Hero Section */}
-      <section className="relative pt-0 pb-0 overflow-hidden">
-        <div className="w-full relative z-10">
-          <img 
-            src="/images/hero_home.png" 
-            alt="Ela Cwynar-Budzińska - O komunikacji po ludzku" 
-            className="w-full h-auto object-cover max-h-[90vh]"
-          />
-        </div>
-      </section>
-
-      {/* Philosophy Section */}
-      <section className="py-24 bg-surface-container-low">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <h2 className="text-4xl md:text-5xl font-heading mb-12 italic">
-            Dlaczego to, co działa w korporacji, uratuje Twój dom i odwrotnie?
-          </h2>
-          <p className="text-lg text-on-surface-variant leading-relaxed">
-            Mechanizmy są te same. Nasze życie nie dzieli się na szczelne przedziały. Problemy z domu zabieramy do pracy, a stres z biura przenosimy do sypialni. Ty jesteś mostem między tymi światami.
+    <main className="flex-grow flex flex-col">
+      <section className="relative px-4 py-24 sm:py-32 lg:py-40 bg-white flex-grow flex items-center justify-center overflow-hidden">
+        {/* Subtle background decoration */}
+        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-50 via-white to-white"></div>
+        
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight text-slate-900 mb-8">
+            Cześć! To moja <span className="text-primary-600">nowa strona</span>
+          </h1>
+          <p className="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Odkryj nowoczesne podejście do tworzenia aplikacji webowych. Czysty kod, wyjątkowy design i niesamowita wydajność w jednym miejscu.
           </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <button className="rounded-full bg-primary-600 px-8 py-4 text-white font-semibold shadow-lg hover:bg-indigo-700 hover:shadow-xl transition-all active:scale-95">
+              Rozpocznij teraz
+            </button>
+            <button className="rounded-full bg-white px-8 py-4 text-slate-900 font-semibold shadow-sm ring-1 ring-inset ring-slate-300 hover:bg-slate-50 transition-all active:scale-95">
+              Dowiedz się więcej
+            </button>
+          </div>
         </div>
       </section>
-    </div>
+    </main>
   );
 }

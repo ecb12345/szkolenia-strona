@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/elacwynar/Desktop/szkolenia-strona/app/layout\":[\"static/media/8e9860b6e62d6359-s.p.woff2\",\"static/media/e4af272ccee01ff0-s.p.woff2\",\"static/media/95d1875af7c44e92-s.p.woff2\",\"static/media/630c17af355fa44e-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
